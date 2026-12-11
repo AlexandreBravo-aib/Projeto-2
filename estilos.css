@@ -1,0 +1,37 @@
+body {
+    background-color: #e9f3df;
+    font-family: Arial, sans-serif;
+    color: #222222;
+}
+
+header {
+    background-color: #397b32;
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    color: #28602a;
+    font-family: Arial, sans-serif;
+}
+
+main {
+    margin: 20px;
+}
+
+.destaque {
+    background-color: #c4e6a9;
+    margin: 20px;
+    padding: 10px;
+}
+
+/* REFLEXÃO - preencher depois de testar o site:
+1. Desafio técnico: [Que regra CSS te deu mais trabalho? Como resolveste?]
+2. Correção de sintaxe: [Que erro encontraste e corrigiste no Notepad++?]
+3. Autoria: [Explica por palavras tuas para que serve href OU src.]
+*/
